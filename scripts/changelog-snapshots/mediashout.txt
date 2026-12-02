@@ -836,7 +836,7 @@ Added ability to "Apply Formatting" for Stage Display text boxes
 Fixed issue for Windows 7 users when trying to activate Online
 Version 7.0.1 (Build 1115) — June 4, 2019
 Original Launch Build.
-Updated: Jun 01 (5 months ago)
+Updated: Jun 01 (6 months ago)
 Other Articles
 How to Set up Remote Control in MediaShout 7
 How to use the Unsplash and Pixabay Integrations in MediaShout 7

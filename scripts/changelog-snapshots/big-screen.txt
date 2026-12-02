@@ -1,4 +1,24 @@
 Change Log
+29th Nov 2026
+Bug Fixes
+Fixed cache client video playback freezing in Chrome/Edge
+18th Nov 2026
+New Features
+Scripture Highlight
+It is now possible to highlight scripture. The colour for the highlight background and text can be configured in theme settings. Highlights that wrap onto more than one line are padded evenly on every line.
+Scripture Strikethough
+It is now possible to strike through text in the scripture editor.
+Scripture Editor Undo
+When editing scriptures this history of your changes are kept so you can undo and redo easily.
+Scripture Paragraphs and Line Breaks
+Press Enter to start a new paragraph, or Shift+Enter for a line break within the same paragraph.
+Changes / Improvements
+Copy/Paste from Microsoft Word
+Pasting scripture from Word Documents now retains formatting.
+Selecting Scripture Text
+If a space is selected before or after a word and formatting is added it will no longer format the leading or trailing white space.
+Bug Fixes
+Fixed scripture preview margins displaying incorrectly
 21st Oct 2026
 New Features
 Content Margins
@@ -47,25 +67,6 @@ Fix Control Surface login loading wrong location when a remote was previously lo
 Changes / Improvements
 YouTube
 Stability improvements. Only buffer YouTube on outputs that show it.
-4th Oct 2026
-Bug Fixes
-Fix sequence playback not showing when switching between sequences
-3rd Oct 2026
-New Features
-Sequences
-Sequence videos now show a preview when playing.
-Changes / Improvements
-Video Playback
-Lower CPU use when playing videos in Safari.
-Monitor Output
-When video preview is off the monitor now shows the video poster.
-Monitor Timers
-CPU usage has been reduced for timers in monitor outputs.
-Bug Fixes
-Fixed outputs staying blank, with only the audio playing, when the browser initially blocked a video from playing automatically.
-Fixed outputs sometimes showing the previous background when backgrounds were changed in quick succession.
-Fixed remote displays sometimes stopping syncing their clock with the control surface during a long session, which could let video playback drift out of sync.
-Fixed the control surface failing to load if its saved settings in the browser became corrupted, and fixed full browser storage interrupting updates to the outputs.
 Page 1 of 24
 Older
 &times; https:// .bigscreen.show username password login

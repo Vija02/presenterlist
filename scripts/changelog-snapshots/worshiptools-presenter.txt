@@ -12,72 +12,56 @@ Get started free
 Manage Account
 Presenter by WorshipTools
 Presenter Change Log
-2026.1.11
-November 2, 2026
+2026.1.14
+November 30, 2026
 New/Improved
-NDI: Added support for transparent backgrounds, eliminating the need for chroma keying.
-Auto-Advance: Added the ability to cancel and resume.
-Loop Connect: Added options to disable start and ending slides.
-Loop Community imports now display track types.
-Slides imported from folders now maintain their original order.
-Media filters and tags are now preserved when using Media pickers.
-Dragging Service Items now automatically scrolls the Service list.
-Consolidated lyric sections in printed Services for a cleaner layout.
-Made various UI/UX improvements.
+Slide Editor: Song keys are now displayed in the Notes/ChordPro panel.
+Improved display transitions to prevent brief black screens during fast transitions.
+Improved video scrubbing and Slide rendering performance.
+Made various UI improvements, including more consistent search field styling and menu behavior.
 Resolved
-Countdown: Fixed an issue where clearing a countdown could cause it to continue into the next day.
-Fixed an issue where default media scale settings were not consistently applied to new Service Items.
-Fixed an issue where duplicating or deleting Slides while using a blank Slide could affect the wrong Slide.
-2026.1.10
-October 26, 2026
+Fixed video looping when using custom in/out points.
+Media Service Items no longer loop by default, regardless of the app's media loop setting.
+Fixed an issue where missing media did not display the proper error message.
+Fixed an issue where identical text on different Slide types could cause Slide content to reappear unexpectedly.
+Print: Fixed an issue where Service group headers could display incorrect text.
+Presenter now enforces the Free plan's 15 Service Item limit, excluding group headers.
+2026.1.14-beta.2
+November 16, 2026
 New/Improved
-Loop Connect: Added the ability to override and resume a session.
-Loop Connect: Improved support for empty lyrics
-Stage Display: add option to show ChordPro as numbers
-SongSelect Lyric Videos are now supported when bulk-applying transition times.
-Countdowns: Added an option to continue counting past zero.
-Added separate transition times for foreground and background content.
-Improved performance when displaying Slides.
-Made various UI/UX improvements.
-Resolved
-Resolve issue causing the Main Audience Output to show as a small window if Display is not connected
-Fixed an issue that prevented the Media page from loading when media tags were not present.
-Improved consistency of section hotkey availability across songs.
-Improved synchronization of original PowerPoint documents.
-Fixed an issue where importing multiple files requiring conversion would not convert the entire batch.
-Fixed an issue where sorting songs by key could cause entries to disappear from the list.
-2026.1.9
-October 20, 2026
+Improved Remote Stage Display experience: Remote Stage Display app now receives a video stream of the existing display
+2026.1.13
+November 16, 2026
 New/Improved
-Stage Display: new option to show ChordPro as numbers
-Stage Display: Standardized sharp and flat notation to use # and b consistently.
-Quick Scripture now uses the configured Stage Display template.
-SongSelect lyric videos are now supported in bulk auto-advance edits.
+Improved media availability when adding a new Service Item from another computer.
+Updated time zone support to account for recent permanent daylight saving time changes.
+Stage Display Templates: Added an option to use Slide text as a fallback when notes are empty.
+Songs imported from other platforms now use the default song template.
+Updated the included default lyrics template.
+Made various UX improvements.
 Resolved
-Fixed screen positioning after ending a PowerPoint session.
-NDI screens now relaunch automatically after settings change.
-Fixed home screen scrolling when content exceeds the available space.
-Fixed an issue where the Service Item Editor's media selector could prevent saving.
-Improved stability when displaying content to prevent issues with slide references.
-2026.1.8
-October 11, 2026
-Resolved:
-Loop Connect: Fixed delayed lyrics at the beginning of a song section
-Loop Connect: Fixed an issue where custom lyrics sometimes failed to render
-Improved stability when displaying Slides
-Improved stability while scrubbing media
-Fixed media transitions to ensure crossfades play smoothly instead of cutting before fading
-Fixed an issue where songs added from Charts did not have the correct Service Item name
-2026.1.7
-October 5, 2026
+Fixed an issue where Songs added to a Service from the Songs page did not use the default media background.
+Print: Fixed an issue where similar sections could be incorrectly collapsed.
+2026.1.13-beta.0
+November 16, 2026
 New/Improved
-SongSelect Lyric videos now support tempo/key changes
-Slide Editor: Add border radius support
-Loop Connect track changes now able to select next track
+Improved Remote Stage Display experience: Remote Stage Display app now receives a video stream of the existing display
+2026.1.12
+November 11, 2026
+New/Improved
+Print: Updated group header styling to match Planning.
+Slide Editor: Added a button to make a layer fill the entire slide.
+Improved efficiency when generating video thumbnails.
+Improved stability through Presenter Remote reconnection
+Various UX and stability improvements
 Resolved
-Fix Stage Display template background color not showing
-Fix Audio playlist delete interaction
-Resolved issues with context menus
+Fixed macOS camera and microphone permission issues with Live Video.
+Fixed countdown reset issues when counting down to a specific time.
+Slides now only use background media when explicitly selected in the Slide type settings.
+Fixed an issue where media layers would loop videos even when the Loop option was disabled.
+Fixed an issue that could prevent Song slides from displaying due to a template loading error.
+Fixed an issue where Presenter Remote was not receiving headers.
+Fixed an issue where Presenter Remote was not updated when external apps modified service items.
 Presenter by WorshipTools
 Download Now!
 Start making better presentations today. Easily and for free.

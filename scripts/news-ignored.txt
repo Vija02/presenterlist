@@ -4,3 +4,4 @@
 # Comments start with #.
 songbeamer 2026-10  # 6.17 announced as a beta
 propresenter 2026-10  # auto: The only release in the text is dated November 4, 2026, which falls outside the target month (October 2026). No stable r
+mediashout 2026-11  # auto: The text has no release entries, only a page timestamp ('Updated: Jun 01'), which is page chrome and not a release. Ther
