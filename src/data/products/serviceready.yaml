@@ -1,0 +1,45 @@
+name: ServiceReady
+tagline: Church presentation app for Mac, iPhone and iPad, built around a service running order.
+description: >-
+  ServiceReady is a church presentation app for Mac, iPhone and iPad. Services are
+  built as a running order of items such as songs, readings and media, which
+  can then be presented to a connected display. Song lookup uses built-in
+  hymnal indexes; lyrics are not included in the app. A song can also be added
+  as a YouTube video link, which needs an internet connection when presented.
+  Content already added to a running order works offline. Services and the
+  library sync between the user's devices through iCloud. Ready-made service
+  templates are included, such as a Candlelight and Carol Service template.
+website: https://servicereadyapp.com
+logo: /logos/serviceready.png
+developer: ServiceReady
+headquarters: United Kingdom
+status: active
+open_source: false
+pricing:
+  models: [freemium, subscription, one_time]
+  pricing_url: https://servicereadyapp.com
+  notes: >-
+    Free to download. Pro is $9.99 per month or $79.99 per year, with a
+    one-time Lifetime option at $229.99. Pro is a single-user plan with
+    iCloud sync.
+platforms: [ios, macos]
+deployment: [desktop]
+features:
+  songs:
+    library: true
+    auto_import: false
+  media:
+    youtube: true
+  connectivity:
+    cloud_sync: true
+    offline: true
+feature_notes:
+  songs.library: Song lookup uses built-in hymnal indexes. Lyrics are not included in the app.
+  songs.auto_import: CCLI SongSelect import is not available.
+  media.youtube: Songs can be added as YouTube video links; these need an internet connection when presented and are not downloaded.
+  connectivity.cloud_sync: Sync is through the user's iCloud account and is single-user.
+  connectivity.offline: The app works fully offline. Only content a user chooses to add as an online link, such as a YouTube video, needs an internet connection when presented.
+sources:
+  - https://servicereadyapp.com
+  - https://apps.apple.com/app/apple-store/id6774817825
+last_verified: 2026-12-02
