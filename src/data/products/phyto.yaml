@@ -1,0 +1,99 @@
+name: phyto
+tagline: Free, open source browser and iPhone presenter for house churches and small groups.
+description: >-
+  phyto is a free, open source presentation tool for small worship gatherings
+  such as house churches and home groups, developed by Studio Liturgy. It runs
+  in the browser, and an iPhone app can put slides on a TV over AirPlay or a
+  cable, or act as a remote for another screen. It includes a built-in
+  catalogue of about 3,000 worship songs, many with chords, and Bible versions
+  from YouVersion. Songs can show several languages on one slide or be marked
+  as call and response. Sets are arranged into gatherings for presenting, and
+  a permanent link or QR code lets everyone follow the words on their own
+  phone. It is licensed under the GPL-3.0 and supported by donations.
+website: https://phyto.live
+logo: /logos/phyto.png
+developer: Studio Liturgy
+founded: 2026
+status: active
+open_source: true
+license: GPL-3.0-only
+source_code_url: https://github.com/studio-liturgy/acts2-phyto
+pricing:
+  models: [free, donation]
+  free_trial: false
+  pricing_url: https://phyto.live/donate
+  notes: Free to use without an account. Signing in (free) adds going live, sharing, groups and sync across devices.
+platforms: [web, ios]
+deployment: [cloud]
+output_note: The output opens in its own browser window or on any device that opens the screen link; the iPhone app is iPhone only.
+features:
+  songs:
+    library: true
+    import_text: true
+    chords: true
+    backgrounds: partial
+  bible:
+    builtin: true
+    licensed: true
+  slides:
+    pdf: true
+  media:
+    video: true
+    images: true
+    youtube: true
+  sources:
+    interaction: true
+  multilingual:
+    bible_translations: true
+    bilingual_display: true
+    side_by_side: true
+    non_latin: true
+  outputs:
+    web_output: true
+  tv_output:
+    casting: true
+  connectivity:
+    cloud_sync: true
+    offline: true
+    remote_control: true
+    collaboration: true
+    web_native: true
+feature_notes:
+  songs.library: A built-in catalogue of about 3,000 worship songs, searchable offline, plus metrical psalms from the Seedbed Psalter. About 1,500 songs include chords.
+  songs.import_text: Lyrics can be pasted in; chord sheets from Ultimate Guitar, WorshipTogether or ChordPro keep their chords on the right words.
+  songs.chords: Chords are shown to musicians and on phones only, never on the projector, as letters or Nashville numbers with transposition.
+  songs.backgrounds: One background for every slide, either a colour or an image with dimming.
+  bible.builtin: Bible versions offered through YouVersion (over 1,400 in more than 1,200 languages), plus KJV and others.
+  bible.licensed: ESV, Chinese Union and Korean Revised are listed among the available versions.
+  slides.pdf: PDFs can be added to a set. Gatherings can also be exported as PDF or PowerPoint.
+  media.youtube: YouTube links and video URLs can be added as media.
+  sources.interaction: Everyone can follow the words on their own phone through one permanent link or QR code, and choose chords, key, text size and theme for their own screen.
+  multilingual.bilingual_display: Multi-Language songs show one column per language together on the slides, in 26 languages with reading aids such as pinyin and romaji.
+  multilingual.side_by_side: Two Bible versions can be stacked verse by verse.
+  multilingual.non_latin: Right-to-left scripts such as Hebrew and Farsi are supported.
+  outputs.web_output: The output is a web page that can be opened in its own window or on any device connected to the screen through a link.
+  tv_output.casting: The output can be cast to a Chromecast or Apple TV, and the iPhone app presents over AirPlay.
+  connectivity.offline: The iPhone app works without an account and offline; the song catalogue is searchable offline. Going live and sync need an internet connection.
+  connectivity.remote_control: The iPhone app can control the slides of a screen opened from a link on another device.
+  connectivity.collaboration: Sets can be shared by email and edited together, and groups share sets and gatherings with one live gathering any member can run.
+release_notes_url: https://phyto.live/updates
+screenshots:
+  - image: https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/52/37/0e/52370e33-8fa1-c441-f053-d71d8b2673fc/Frame_6.png/600x1304bb.jpg
+    source: https://apps.apple.com/app/id6834818764
+    caption: iPhone song editor with chords above the lyrics
+  - image: https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d8/d0/69/d8d0690c-6953-e858-4d7b-6933e23c573d/Frame_2.png/600x1304bb.jpg
+    source: https://apps.apple.com/app/id6834818764
+    caption: A gathering with songs, scripture and media sets in running order
+  - image: https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a5/8b/88/a58b8857-97a6-a081-4447-f3d38757c2e8/Frame_3.png/600x1304bb.jpg
+    source: https://apps.apple.com/app/id6834818764
+    caption: Go live with a share link and QR code, and the follow-along view on a phone
+  - image: https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/24/12/dd/2412ddf0-d9cc-1ec8-4d38-6726bc4fe5cb/Frame_4.png/600x1304bb.jpg
+    source: https://apps.apple.com/app/id6834818764
+    caption: Presenting from an iPhone with section buttons and previous/next controls
+sources:
+  - https://phyto.live
+  - https://phyto.live/updates
+  - https://github.com/studio-liturgy/acts2-phyto
+  - https://apps.apple.com/app/id6834818764
+  - https://github.com/Vija02/presenterlist/issues/2
+last_verified: 2026-12-14
