@@ -13,6 +13,18 @@ What's New
 Requirements
 Download
 What's New in EasyWorship
+Build 8.1.116
+Nov 9, 2026
+Song Reflow
+Quickly reorganize song slides by choosing 1, 2, or 4 lines per slide, splitting by stanza, or manually selecting where slides break.
+Default Theme Settings
+Set default themes for songs, scripture, and presentations independently for Main and Alternate outputs in Settings.
+Database Upgrades
+Updated the database architecture to support future cloud sync between computers and online Planning.
+General Enhancements
+View more info
+General Bug Fixes
+View more info
 Build 8.0.49
 Jun 30, 2026
 General Bug Fixes

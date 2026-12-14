@@ -1,5 +1,134 @@
 C hangelog
 Updates, changes, and improvements at Pewbeam
+3.0.4 November 30, 2026 New Feature!
+Slides that keep pace with the sermon, and steadier verses in every language.
+A dded
+Follow the service: With Follow the service on, your slides move on as the preacher reaches them, without anyone saying "next slide". Pewbeam reads each slide's title, points and speaker notes when you import, generate or save a deck, and moves to the next slide when it hears that slide's point being made. It only ever moves one slide ahead, and only while slides are on the live output; otherwise it suggests the next slide for you to send. Take over at any moment and it steps back for the rest of the service.
+A slide read aloud: When the preacher reads a heading or point from the next slide word for word, the slide changes as the line ends. This works for sermons in English today.
+Speaker notes come with your deck: PowerPoint speaker notes and PDF page text now come in when you import, and AI-generated decks keep their speaker notes.
+F ixed
+Songs in every language: Songs now offers every language Pewbeam preaches in, German included, when you import or write a song. Imported songs take the language their words are in, from SongBeamer, OpenSong, ProPresenter, EasyWorship and every other format, and a song whose language can't be told takes your sermon language instead of English.
+No verse comes back uninvited: A verse read a minute ago no longer returns to the screen when the preacher moves on to say something else, in every sermon language.
+The right chapter and book: "Chapter 13, verse 4" straight after Psalm 23 now goes to chapter 13, "1 Corinthians 13" after Romans 8 no longer shows Romans 8:1, and "Romans, verse three" after Mark 4 is no longer read as Mark 4:3.
+Numbers still being spoken: "Chapter twenty…" no longer gives up on chapter 21 before the preacher has finished saying it.
+PowerPoint layout: Text boxes in imported PowerPoint decks keep the position and size their slide layout gives them.
+Fonts on the first slide: The first slide after you restart Pewbeam now draws in the deck's own font, in every weight and italic the deck uses.
+C hanged
+Lighter on the computer: Verse search uses fewer processor cores on computers with many of them, with no loss of speed.
+3.0.3 November 29, 2026 New Feature!
+Pewbeam now follows sermons preached in Portuguese and Russian.
+A dded
+Portuguese: Choose Português in Settings → Language. Pewbeam hears references like "João 3:16" or "primeira aos Coríntios, capítulo 13" and puts the verse on screen, with the Bíblia Livre free and the Bíblia Portuguesa Mundial on paid plans.
+Russian: Choose Русский in Settings → Language. Pewbeam follows references like "Иоанна, 3-я глава, 16-й стих" and shows the Synodal Bible in its own numbering, so Psalm 22 is the psalm Russian preachers know as Псалом 22.
+Verses from a quote: In both languages, when a preacher quotes a verse without naming it, Pewbeam offers it in Recent Detections for you to send.
+Songs in Portuguese and Russian: Import, search online and follow songs in either language.
+F ixed
+Cyrillic on every output: Russian text now draws cleanly on HDMI and NDI outputs, whichever theme font you use.
+3.0.2 November 28, 2026 New Feature!
+A stage timer for every part of the service, and a Live view that matches every screen.
+A dded
+Timer: Press Timer in the top bar, give it a name (Sermon, Choir, Worship, Announcements), set the length and pick the screen it shows on. It turns amber when time is short, and at zero it counts over or shows Time up .
+It moves aside for the Word: When scripture, a song or a slide goes live, the timer glides into a corner and comes back when you clear. Or set a screen to Timer only for your stage monitor.
+Timer controls under the Live view: While a timer runs, pause it, add or take off a minute, or move to the next part right under the Live view, without leaving what you're presenting.
+Run order: List the parts of your service and start each one in turn. Bring in your order of service from a photo, a PDF or pasted text.
+Your look: Choose the font and colours, the corner it moves to, and a transparent background for NDI and livestream keying.
+F ixed
+Outputs 2, 3 and 4 in the Live view: The Live view now shows exactly what each output is showing, and updates the moment the verse changes, so your team in the booth always sees what the congregation sees.
+3.0.1 November 28, 2026 New Feature!
+Guided tours for every screen, and the Songs tour for churches that already had songs.
+A dded
+Guided tours everywhere: The first time you open Scriptures, Slides, Songs, the Song Editor or the Theme designer, a short tour walks you through it, including everything Pewbeam does for you automatically and with AI.
+Take a tour again: Settings → Help → Guided tours lists every tour. Press Start to replay one whenever you like.
+I mproved
+Start, Pause, Resume: The listening button on the live transcript now says just what it does.
+F ixed
+The Songs tour: Churches that already had their own songs now get the tour of the new Songs screen.
+3.0.0 November 27, 2026 New Feature!
+Songs for every church, your EasyWorship songs found for you, referrals that reward you, and a Settings search.
+A dded
+Songs on every plan: Every church can now keep its song library in Pewbeam: bring songs in, build setlists, and present lyrics by hand, with the public-domain hymnal included. Plus and Core add the AI side: Pewbeam follows the singers, finds a song online while it's sung, searches online, runs the slide timer, and puts your CCLI licence on screen.
+Your songs, already found: The first time you open Songs, Pewbeam has already looked on this computer for your EasyWorship library (and ProPresenter, OpenLP or FreeShow). One click brings them all in, and you check every song before anything is saved.
+Guided tours: A short tour of the Songs screen, and another of the Song Editor the first time you open it.
+Invite a church: Share your referral link from Settings → Referrals by WhatsApp, email, X, Facebook or LinkedIn, or send an invite by email. The church you invite gets 10% off its first payment, and you unlock rewards as more churches join.
+Search settings: Type in the Settings sidebar to find any setting. Pewbeam opens its section and circles it for you.
+Shadows on shapes and images: Add a drop shadow to a shape or image in the theme designer and the slide editor. Text and QR code shadows now match the editor and scale with your output.
+Shape controls in the slide editor: Place shapes exactly, round each corner on its own, and fade any edge, as in the theme designer.
+Clear scripture after 30 seconds: A shorter option for taking a verse off the screen automatically.
+I mproved
+A roomier Settings window: Settings now sizes itself to your screen, with a slimmer sidebar.
+When transcription can't start: Pewbeam now says why (no internet, sign-in expired, plan, or microphone) and what to do, and retries once by itself when the service has a brief hiccup.
+F ixed
+AI slide edits: Asking the slide assistant for a change no longer stops with "reached its output limit".
+Reconnecting transcription: After a dropped connection, Pewbeam no longer shows transcription as recovered before it really is.
+2.8.3 November 23, 2026 New Feature!
+Songs that follow a live band, a song found online while it's sung, shape controls in the theme designer, and a check before renewing.
+A dded
+Songs found while they're sung (Core plan): If the choir starts a song that isn't in your library, Pewbeam finds it online within seconds and offers it in Song detections. Present it and it's saved to your library.
+Shape layout in the theme designer: Select a shape or image to place it exactly: align it to the frame, or type its position and size. Bring it forward or send it back from the right-click menu, or with Cmd+] and Cmd+[.
+Corners and fades, one side at a time: Round each corner of a shape on its own, and fade any edge of it, not just the top. The output matches what you see in the designer.
+I mproved
+Songs with a live band (Core plan): Pewbeam follows singers over a full band and choir much better: it keeps its place when a line repeats across verses, mends words the band drowns out, and holds the song until someone actually starts talking.
+Renewing your plan: If your plan isn't set to renew, Renew now shows you the amount and asks before it charges your card.
+F ixed
+Verses inside shapes: A long verse no longer spills out of its box or shape on air.
+Songs (Core plan): A single word heard during worship no longer brings up unrelated hymns in Song detections.
+2.8.2 November 18, 2026 New Feature!
+Songs, sign-in with Google, steadier transcription, and fewer wrong verses on screen.
+A dded
+Songs (Core plan): Bring your song library over from EasyWorship in one click. Pewbeam finds it on this computer, including older EasyWorship 2009 libraries. Build setlists, present lyrics, and let Pewbeam follow the singers.
+Continue with Google: Sign in to the desktop app through your browser, with Google or with your email and password.
+Keep computer awake: A new switch in Settings → App, on by default. While Pewbeam is open, the computer and its screen stay awake, so a service you aren't watching keeps running.
+Excerpts on a transparent background: In Settings → Excerpts, set excerpts on your brand background or on nothing at all, to lay them over a camera shot in your switcher.
+Clear an excerpt from the card: The excerpt on screen now shows Live, and its button takes it off the output.
+A larger word study: Open the Original Languages window wider, and set the lexicon callout up to size 64 in the theme designer.
+I mproved
+Verse suggestions: Pewbeam now waits for a reason before it suggests a verse: the words match it, a phrase only that verse has, the passage being read, or "the Bible says". Recent Detections fills with far fewer wrong verses, and retold stories and short quotes come up sooner.
+Voice commands mid-sentence: "Go to verse nine" works inside a longer sentence, and follows the passage being read.
+Steadier transcription: When the connection drops, Pewbeam reconnects on its own straight away instead of waiting for a backup to take over.
+Offline transcription on more computers: It now works on Intel Macs and on Windows PCs from 2013 onwards. Older processors get a clear message instead of a crash.
+Downloads on slow connections: Resource and language packs resume reliably on slow or patchy internet.
+Sign-in on church networks: Sign-in works through your computer's proxy settings, and says what went wrong when it can't reach pewbeam.com.
+F ixed
+Numbers still being spoken: A verse no longer flashes up early while the preacher is still saying the number ("John three six…" before "sixteen", or Swahili "kumi" before "na sita").
+Excerpt backgrounds: An excerpt's background no longer changes by itself while it's on screen.
+Songs (Core plan): Deleting saved songs and setlists works, including hymns you've edited. Auto shows "Not listening" when transcription is off, and auto-advance picks a song back up after following another. Imports keep labels like "Verse 1 (a)" out of the lyrics.
+NDI: If an NDI output can't start, Pewbeam now tells you, with the fix for Windows Firewall.
+Theme switching: A verse sent while you switch themes goes out in the new theme.
+Windows crash: Fixed a crash caused by some Windows keyboards.
+Output windows: Microphone warnings no longer appear on the projector.
+2.7.2 November 15, 2026 Fixes
+Pewbeam opens again on older Macs.
+F ixed
+Blank window on macOS Monterey: On some Macs running macOS 12 Monterey, such as a 2017 MacBook Air, Pewbeam opened to an empty window and went no further. It now starts as normal. Because the app couldn't open to update itself, download Pewbeam again from pewbeam.com and install it over your current copy. Your settings and themes stay as they are.
+2.7.1 November 8, 2026 New Feature!
+Justified text, every theme within reach, and alignment you can trust.
+A dded
+Search your themes: The theme pickers for each output, the default song theme in Settings → Songs, and the song editor now list every theme, with a search box at the top. Type a few letters to find the one you want.
+F ixed
+Justified text: The justify button now works. Text spreads to both edges of its box, with each paragraph's last line left as it is, in the slide designer and the theme designer, and on preview, live, HDMI and NDI. Scripture, slides and song lyrics all justify the same way.
+Every theme in the list: Theme menus could look like they only held a handful of themes. Every theme is now shown, and you can search them.
+Layout alignment: The alignment buttons in Layout now highlight where your text box actually sits. On slides with a custom size, they also line the box up with the real edges of the slide.
+2.7.0 November 6, 2026 New Feature!
+Songs, German and Swahili, and transcription that keeps going.
+A dded
+Songs: A new Songs tab for worship. Keep your church's songs in one library, import them from PowerPoint, Word, PDF, text and common song files, plan setlists, and put lyrics on every screen with the same themes you use for scripture. A public-domain hymnal comes built in.
+Songs that follow along: Pewbeam listens as the congregation sings, recognises the song, and moves through the lyrics with them. If a song isn't on your computer yet, Pewbeam can find it online.
+CCLI reporting: Add your CCLI licence number in Settings → Songs to show the copyright notice on a song's first slide, and export a usage log of every song shown.
+German and Swahili: Bibles and verse detection in German and Swahili. Choose them in Settings → Language.
+Swiss German: Pick Deutsch (Schweiz) as the sermon language and Pewbeam transcribes Swiss German while scripture stays in German.
+A nudge on the right language: When the sermon language is on Auto and Pewbeam is struggling, for example during a Swahili sermon, it suggests switching to the language being preached. The switch takes effect straight away, without restarting transcription.
+Card or bank transfer: Paying in naira now asks whether you'd like to pay by card or by bank transfer.
+Songs is available on Core plans.
+C hanged
+Transcription that keeps going: If our speech service has trouble during a service, Pewbeam switches to a backup automatically, so the transcript and verse detection carry on.
+A little grace on renewals: If a renewal payment is declined, transcription keeps working for two more days while you sort it out.
+Yearly plans: The yearly saving now reads as "2 months free".
+F ixed
+Psalms by number: Saying "Psalm one nineteen" now opens Psalm 119.
+Signing in on some networks: Sign-in and transcription now start on networks with a broken IPv6 connection.
+Swahili counting: Counting in Swahili no longer puts a verse on the live screen by mistake.
+No watermark on slides: Slides no longer show the free-plan watermark on any output.
+Slide transitions: Moving on while a transition is still playing now cuts cleanly to the new slide.
 2.6.20 October 28, 2026 Fixes
 Steadier transcription through long services.
 F ixed
@@ -155,6 +284,145 @@ Free-plan transcription: Sessions that reach the transcription limit mid-service
 NDI cleanup: NDI outputs are now cleaned up when Pewbeam exits.
 Resource downloads: Improved reliability for resource-pack downloads on networks with DNS resolution issues.
 Publish status: Publish failures are now reported accurately, and publish state persists correctly.
+3.0.4 November 30, 2026
+New Feature!
+Slides that keep pace with the sermon, and steadier verses in every language.
+A dded
+Follow the service: With Follow the service on, your slides move on as the preacher reaches them, without anyone saying "next slide". Pewbeam reads each slide's title, points and speaker notes when you import, generate or save a deck, and moves to the next slide when it hears that slide's point being made. It only ever moves one slide ahead, and only while slides are on the live output; otherwise it suggests the next slide for you to send. Take over at any moment and it steps back for the rest of the service.
+A slide read aloud: When the preacher reads a heading or point from the next slide word for word, the slide changes as the line ends. This works for sermons in English today.
+Speaker notes come with your deck: PowerPoint speaker notes and PDF page text now come in when you import, and AI-generated decks keep their speaker notes.
+F ixed
+Songs in every language: Songs now offers every language Pewbeam preaches in, German included, when you import or write a song. Imported songs take the language their words are in, from SongBeamer, OpenSong, ProPresenter, EasyWorship and every other format, and a song whose language can't be told takes your sermon language instead of English.
+No verse comes back uninvited: A verse read a minute ago no longer returns to the screen when the preacher moves on to say something else, in every sermon language.
+The right chapter and book: "Chapter 13, verse 4" straight after Psalm 23 now goes to chapter 13, "1 Corinthians 13" after Romans 8 no longer shows Romans 8:1, and "Romans, verse three" after Mark 4 is no longer read as Mark 4:3.
+Numbers still being spoken: "Chapter twenty…" no longer gives up on chapter 21 before the preacher has finished saying it.
+PowerPoint layout: Text boxes in imported PowerPoint decks keep the position and size their slide layout gives them.
+Fonts on the first slide: The first slide after you restart Pewbeam now draws in the deck's own font, in every weight and italic the deck uses.
+C hanged
+Lighter on the computer: Verse search uses fewer processor cores on computers with many of them, with no loss of speed.
+3.0.3 November 29, 2026
+New Feature!
+Pewbeam now follows sermons preached in Portuguese and Russian.
+A dded
+Portuguese: Choose Português in Settings → Language. Pewbeam hears references like "João 3:16" or "primeira aos Coríntios, capítulo 13" and puts the verse on screen, with the Bíblia Livre free and the Bíblia Portuguesa Mundial on paid plans.
+Russian: Choose Русский in Settings → Language. Pewbeam follows references like "Иоанна, 3-я глава, 16-й стих" and shows the Synodal Bible in its own numbering, so Psalm 22 is the psalm Russian preachers know as Псалом 22.
+Verses from a quote: In both languages, when a preacher quotes a verse without naming it, Pewbeam offers it in Recent Detections for you to send.
+Songs in Portuguese and Russian: Import, search online and follow songs in either language.
+F ixed
+Cyrillic on every output: Russian text now draws cleanly on HDMI and NDI outputs, whichever theme font you use.
+3.0.2 November 28, 2026
+New Feature!
+A stage timer for every part of the service, and a Live view that matches every screen.
+A dded
+Timer: Press Timer in the top bar, give it a name (Sermon, Choir, Worship, Announcements), set the length and pick the screen it shows on. It turns amber when time is short, and at zero it counts over or shows Time up .
+It moves aside for the Word: When scripture, a song or a slide goes live, the timer glides into a corner and comes back when you clear. Or set a screen to Timer only for your stage monitor.
+Timer controls under the Live view: While a timer runs, pause it, add or take off a minute, or move to the next part right under the Live view, without leaving what you're presenting.
+Run order: List the parts of your service and start each one in turn. Bring in your order of service from a photo, a PDF or pasted text.
+Your look: Choose the font and colours, the corner it moves to, and a transparent background for NDI and livestream keying.
+F ixed
+Outputs 2, 3 and 4 in the Live view: The Live view now shows exactly what each output is showing, and updates the moment the verse changes, so your team in the booth always sees what the congregation sees.
+3.0.1 November 28, 2026
+New Feature!
+Guided tours for every screen, and the Songs tour for churches that already had songs.
+A dded
+Guided tours everywhere: The first time you open Scriptures, Slides, Songs, the Song Editor or the Theme designer, a short tour walks you through it, including everything Pewbeam does for you automatically and with AI.
+Take a tour again: Settings → Help → Guided tours lists every tour. Press Start to replay one whenever you like.
+I mproved
+Start, Pause, Resume: The listening button on the live transcript now says just what it does.
+F ixed
+The Songs tour: Churches that already had their own songs now get the tour of the new Songs screen.
+3.0.0 November 27, 2026
+New Feature!
+Songs for every church, your EasyWorship songs found for you, referrals that reward you, and a Settings search.
+A dded
+Songs on every plan: Every church can now keep its song library in Pewbeam: bring songs in, build setlists, and present lyrics by hand, with the public-domain hymnal included. Plus and Core add the AI side: Pewbeam follows the singers, finds a song online while it's sung, searches online, runs the slide timer, and puts your CCLI licence on screen.
+Your songs, already found: The first time you open Songs, Pewbeam has already looked on this computer for your EasyWorship library (and ProPresenter, OpenLP or FreeShow). One click brings them all in, and you check every song before anything is saved.
+Guided tours: A short tour of the Songs screen, and another of the Song Editor the first time you open it.
+Invite a church: Share your referral link from Settings → Referrals by WhatsApp, email, X, Facebook or LinkedIn, or send an invite by email. The church you invite gets 10% off its first payment, and you unlock rewards as more churches join.
+Search settings: Type in the Settings sidebar to find any setting. Pewbeam opens its section and circles it for you.
+Shadows on shapes and images: Add a drop shadow to a shape or image in the theme designer and the slide editor. Text and QR code shadows now match the editor and scale with your output.
+Shape controls in the slide editor: Place shapes exactly, round each corner on its own, and fade any edge, as in the theme designer.
+Clear scripture after 30 seconds: A shorter option for taking a verse off the screen automatically.
+I mproved
+A roomier Settings window: Settings now sizes itself to your screen, with a slimmer sidebar.
+When transcription can't start: Pewbeam now says why (no internet, sign-in expired, plan, or microphone) and what to do, and retries once by itself when the service has a brief hiccup.
+F ixed
+AI slide edits: Asking the slide assistant for a change no longer stops with "reached its output limit".
+Reconnecting transcription: After a dropped connection, Pewbeam no longer shows transcription as recovered before it really is.
+2.8.3 November 23, 2026
+New Feature!
+Songs that follow a live band, a song found online while it's sung, shape controls in the theme designer, and a check before renewing.
+A dded
+Songs found while they're sung (Core plan): If the choir starts a song that isn't in your library, Pewbeam finds it online within seconds and offers it in Song detections. Present it and it's saved to your library.
+Shape layout in the theme designer: Select a shape or image to place it exactly: align it to the frame, or type its position and size. Bring it forward or send it back from the right-click menu, or with Cmd+] and Cmd+[.
+Corners and fades, one side at a time: Round each corner of a shape on its own, and fade any edge of it, not just the top. The output matches what you see in the designer.
+I mproved
+Songs with a live band (Core plan): Pewbeam follows singers over a full band and choir much better: it keeps its place when a line repeats across verses, mends words the band drowns out, and holds the song until someone actually starts talking.
+Renewing your plan: If your plan isn't set to renew, Renew now shows you the amount and asks before it charges your card.
+F ixed
+Verses inside shapes: A long verse no longer spills out of its box or shape on air.
+Songs (Core plan): A single word heard during worship no longer brings up unrelated hymns in Song detections.
+2.8.2 November 18, 2026
+New Feature!
+Songs, sign-in with Google, steadier transcription, and fewer wrong verses on screen.
+A dded
+Songs (Core plan): Bring your song library over from EasyWorship in one click. Pewbeam finds it on this computer, including older EasyWorship 2009 libraries. Build setlists, present lyrics, and let Pewbeam follow the singers.
+Continue with Google: Sign in to the desktop app through your browser, with Google or with your email and password.
+Keep computer awake: A new switch in Settings → App, on by default. While Pewbeam is open, the computer and its screen stay awake, so a service you aren't watching keeps running.
+Excerpts on a transparent background: In Settings → Excerpts, set excerpts on your brand background or on nothing at all, to lay them over a camera shot in your switcher.
+Clear an excerpt from the card: The excerpt on screen now shows Live, and its button takes it off the output.
+A larger word study: Open the Original Languages window wider, and set the lexicon callout up to size 64 in the theme designer.
+I mproved
+Verse suggestions: Pewbeam now waits for a reason before it suggests a verse: the words match it, a phrase only that verse has, the passage being read, or "the Bible says". Recent Detections fills with far fewer wrong verses, and retold stories and short quotes come up sooner.
+Voice commands mid-sentence: "Go to verse nine" works inside a longer sentence, and follows the passage being read.
+Steadier transcription: When the connection drops, Pewbeam reconnects on its own straight away instead of waiting for a backup to take over.
+Offline transcription on more computers: It now works on Intel Macs and on Windows PCs from 2013 onwards. Older processors get a clear message instead of a crash.
+Downloads on slow connections: Resource and language packs resume reliably on slow or patchy internet.
+Sign-in on church networks: Sign-in works through your computer's proxy settings, and says what went wrong when it can't reach pewbeam.com.
+F ixed
+Numbers still being spoken: A verse no longer flashes up early while the preacher is still saying the number ("John three six…" before "sixteen", or Swahili "kumi" before "na sita").
+Excerpt backgrounds: An excerpt's background no longer changes by itself while it's on screen.
+Songs (Core plan): Deleting saved songs and setlists works, including hymns you've edited. Auto shows "Not listening" when transcription is off, and auto-advance picks a song back up after following another. Imports keep labels like "Verse 1 (a)" out of the lyrics.
+NDI: If an NDI output can't start, Pewbeam now tells you, with the fix for Windows Firewall.
+Theme switching: A verse sent while you switch themes goes out in the new theme.
+Windows crash: Fixed a crash caused by some Windows keyboards.
+Output windows: Microphone warnings no longer appear on the projector.
+2.7.2 November 15, 2026
+Fixes
+Pewbeam opens again on older Macs.
+F ixed
+Blank window on macOS Monterey: On some Macs running macOS 12 Monterey, such as a 2017 MacBook Air, Pewbeam opened to an empty window and went no further. It now starts as normal. Because the app couldn't open to update itself, download Pewbeam again from pewbeam.com and install it over your current copy. Your settings and themes stay as they are.
+2.7.1 November 8, 2026
+New Feature!
+Justified text, every theme within reach, and alignment you can trust.
+A dded
+Search your themes: The theme pickers for each output, the default song theme in Settings → Songs, and the song editor now list every theme, with a search box at the top. Type a few letters to find the one you want.
+F ixed
+Justified text: The justify button now works. Text spreads to both edges of its box, with each paragraph's last line left as it is, in the slide designer and the theme designer, and on preview, live, HDMI and NDI. Scripture, slides and song lyrics all justify the same way.
+Every theme in the list: Theme menus could look like they only held a handful of themes. Every theme is now shown, and you can search them.
+Layout alignment: The alignment buttons in Layout now highlight where your text box actually sits. On slides with a custom size, they also line the box up with the real edges of the slide.
+2.7.0 November 6, 2026
+New Feature!
+Songs, German and Swahili, and transcription that keeps going.
+A dded
+Songs: A new Songs tab for worship. Keep your church's songs in one library, import them from PowerPoint, Word, PDF, text and common song files, plan setlists, and put lyrics on every screen with the same themes you use for scripture. A public-domain hymnal comes built in.
+Songs that follow along: Pewbeam listens as the congregation sings, recognises the song, and moves through the lyrics with them. If a song isn't on your computer yet, Pewbeam can find it online.
+CCLI reporting: Add your CCLI licence number in Settings → Songs to show the copyright notice on a song's first slide, and export a usage log of every song shown.
+German and Swahili: Bibles and verse detection in German and Swahili. Choose them in Settings → Language.
+Swiss German: Pick Deutsch (Schweiz) as the sermon language and Pewbeam transcribes Swiss German while scripture stays in German.
+A nudge on the right language: When the sermon language is on Auto and Pewbeam is struggling, for example during a Swahili sermon, it suggests switching to the language being preached. The switch takes effect straight away, without restarting transcription.
+Card or bank transfer: Paying in naira now asks whether you'd like to pay by card or by bank transfer.
+Songs is available on Core plans.
+C hanged
+Transcription that keeps going: If our speech service has trouble during a service, Pewbeam switches to a backup automatically, so the transcript and verse detection carry on.
+A little grace on renewals: If a renewal payment is declined, transcription keeps working for two more days while you sort it out.
+Yearly plans: The yearly saving now reads as "2 months free".
+F ixed
+Psalms by number: Saying "Psalm one nineteen" now opens Psalm 119.
+Signing in on some networks: Sign-in and transcription now start on networks with a broken IPv6 connection.
+Swahili counting: Counting in Swahili no longer puts a verse on the live screen by mistake.
+No watermark on slides: Slides no longer show the free-plan watermark on any output.
+Slide transitions: Moving on while a transition is still playing now cuts cleanly to the new slide.
 2.6.20 October 28, 2026
 Fixes
 Steadier transcription through long services.
