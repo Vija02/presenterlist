@@ -1,0 +1,132 @@
+name: LlamaPresenter
+tagline: Mac, Windows and browser presenter for multilingual lyrics and scripture, with an MCP server for AI agents.
+description: >-
+  LlamaPresenter is church presentation software for song lyrics, Bible
+  verses and slides. It is a desktop app for macOS and Windows, and the same
+  account also opens in a web browser. Songs and Bible passages can show
+  several languages on one slide, with up to three Bible translations side by
+  side, and each output (projector, stage display, livestream) can carry its
+  own language mix. Outputs can open as links on other devices, and the stream
+  output is a transparent web page for OBS, vMix and similar tools. The
+  desktop app adds native display control, camera, capture card and NDI
+  inputs, NDI output and, on macOS, Syphon output. It has a built-in MCP
+  server, off by default, that lets AI agents such as Claude Code, OpenAI
+  Codex or Gemini CLI read the library, create songs and presentations, and
+  render looping background videos; agents cannot control the live
+  presentation. The Free plan has watermarked outputs and limits on saved
+  songs, playlists and presentations; Pro removes both.
+website: https://llamapresenter.com
+logo: /logos/llamapresenter.svg
+developer: LlamaPresenter
+status: active
+open_source: false
+pricing:
+  models: [freemium, subscription]
+  free_trial: false
+  starting_price: $19/month
+  pricing_url: https://llamapresenter.com/pricing
+  notes: >-
+    Free has no time limit but adds a watermark to screen outputs and allows 2
+    Bible languages on a slide, 15 saved songs, 1 playlist and 5
+    presentations. Pro ($19 a month or $190 a year) removes the watermark and
+    limits and covers one computer running the desktop app; each extra
+    computer running at the same time is $9 a month. An optional AI Video
+    Studio license ($300 a year) removes the watermark from rendered
+    background videos.
+platforms: [macos, windows, web]
+deployment: [desktop, cloud]
+output_note: Projector, stage and stream outputs can each open as a link in a browser on another device.
+features:
+  songs:
+    library: true
+    import_other: true
+    import_text: true
+    backgrounds: true
+  bible:
+    builtin: true
+  slides:
+    powerpoint: true
+    pdf: true
+    animations: false
+  media:
+    video: true
+    audio: true
+    images: true
+  sources:
+    camera: true
+    timers: true
+    messages: true
+  multilingual:
+    bible_translations: true
+    bilingual_display: true
+    side_by_side: true
+    non_latin: true
+  automation:
+    mcp: true
+    ai: true
+  outputs:
+    multiple: addon
+    stage_display: true
+    lower_thirds: true
+    web_output: true
+  broadcast_video:
+    ndi: true
+  streaming:
+    rtmp: false
+    youtube: false
+    facebook: false
+  connectivity:
+    cloud_sync: partial
+    offline: partial
+    remote_control: true
+    collaboration: true
+    web_native: true
+feature_notes:
+  songs.import_other: Song lyrics can be imported from ProPresenter .pro and .proBundle exports.
+  songs.import_text: Songs can be created from plain lyrics, where lines like [Verse 1] label the groups.
+  songs.backgrounds: Background images and videos play behind lyrics. The AI Video Studio renders looping backgrounds from ready-made looks on the computer; without the AI Video Studio license its renders carry a watermark.
+  bible.builtin: Georgian, English, Russian, Greek, Arabic and Latin Bibles are included, and over a thousand more can be added from online archives. Zefania XML, OpenSong, USX, OSIS and Beblia files can also be imported.
+  slides.powerpoint: PowerPoint files are imported as slide images.
+  slides.animations: Imported PowerPoint and PDF files become static slide images.
+  sources.camera: Camera, capture card and NDI video inputs are in the desktop app, where supported.
+  sources.timers: A stage timer with an agenda and countdown runs in Stage View and also as a link of its own.
+  sources.messages: Private stage messages can be shown, expanded or flashed on the stage display while the audience screen stays unchanged.
+  multilingual.bilingual_display: A song's original lyrics and translation are kept paired on the same slides.
+  multilingual.side_by_side: Up to three Bible translations can be shown side by side; Free allows 2 Bible languages on a slide.
+  multilingual.non_latin: Georgian, Greek, Russian and Arabic Bibles are among those included.
+  automation.mcp: The desktop app's MCP server is off by default, listens only on 127.0.0.1 and needs a bearer key. Agents can read the library, create and update songs and presentations, and render background videos, but cannot go live or change slides.
+  automation.ai: AI features come through the user's own agent (Claude Code, OpenAI Codex, Gemini CLI or another MCP client) and its subscription; LlamaPresenter does not charge for AI.
+  outputs.multiple: The main screen link can be opened on any number of devices showing the same slide; extra named screens with their own resolution, look and content need Pro.
+  outputs.lower_thirds: The stream output is a transparent web page; a Lower Third view shows name cards that clear after a set time.
+  outputs.web_output: Outputs open as links in a browser, for TVs or as an OBS / vMix browser source.
+  broadcast_video.ndi: NDI input and output are in the desktop app; the macOS app also publishes Syphon.
+  streaming.rtmp: The livestream itself is mixed and published with broadcast software such as OBS or vMix.
+  connectivity.cloud_sync: The web version keeps its library in the account; the desktop app's library stays on the computer and does not sync with the web version.
+  connectivity.offline: The desktop app can present songs, scripture and media prepared in advance without internet; sign-in and plan checks need a connection.
+  connectivity.remote_control: The console can be opened in a phone browser to move through slides and search passages.
+  connectivity.collaboration: A second operator can open the same session in a web browser on another laptop or phone and see the same live slide.
+release_notes_url: https://llamapresenter.com/changelog
+screenshots:
+  - image: https://llamapresenter.com/images/home-console-hero.webp
+    source: https://llamapresenter.com
+    caption: Desktop console with a song's slides, media bin and a bilingual audience preview
+  - image: https://llamapresenter.com/images/console-studio.webp
+    source: https://llamapresenter.com
+    caption: Scripture tab with verse slides from two passages and an English and Ukrainian preview
+  - image: https://llamapresenter.com/images/console-stage.webp
+    source: https://llamapresenter.com/solutions
+    caption: Stage tab with stage display preview, timers and stage messages
+sources:
+  - https://llamapresenter.com
+  - https://llamapresenter.com/faq
+  - https://llamapresenter.com/pricing
+  - https://llamapresenter.com/desktop-app
+  - https://llamapresenter.com/llms-full.txt
+  - https://llamapresenter.com/church-presentation-mcp-server
+  - https://llamapresenter.com/multi-screen-management
+  - https://llamapresenter.com/stage-display
+  - https://llamapresenter.com/live-video-streaming-software-for-churches
+  - https://llamapresenter.com/multilingual-church-presentation-software
+  - https://llamapresenter.com/guides/presentations
+  - https://llamapresenter.com/guides/migrate-from-propresenter
+last_verified: 2026-12-15
